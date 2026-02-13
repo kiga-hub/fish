@@ -8,6 +8,10 @@ A modern full-stack application for fish identification, care guides, and catego
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
+## 📸 Screenshots
+
+![Fish Care App Screenshot](docs/fish.PNG)
+
 ## ✨ Features
 
 - **Fish Identification**: Upload images to identify fish species using AI-powered recognition
